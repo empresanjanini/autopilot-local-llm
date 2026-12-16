@@ -1,0 +1,25 @@
+# autopilot-local-llm
+
+> Sua IA instala a melhor IA local para o seu computador
+
+## Documentation
+
+- [README](README.md): project overview and primary usage documentation.
+- [AGENTS.md](AGENTS.md): repository-specific instructions for coding agents.
+- [CLAUDE.md](CLAUDE.md): additional project instructions.
+- [LICENSE](LICENSE): license terms.
+- [README.en.md](README.en.md): English project overview and usage.
+
+## Project structure
+
+- `cockpit/`.
+- `examples/`: examples and sample configurations.
+- `licenses/`.
+- `scripts/`: developer and build scripts.
+- `skills/`.
+- `tests/`: automated tests.
+
+## Repository
+
+- [GitHub repository](https://github.com/empresanjanini/autopilot-local-llm)
+- Default branch: `main`.
