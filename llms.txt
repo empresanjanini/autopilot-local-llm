@@ -2,24 +2,22 @@
 
 > Sua IA instala a melhor IA local para o seu computador
 
-## Documentation
+## Start here
 
-- [README](README.md): project overview and primary usage documentation.
-- [AGENTS.md](AGENTS.md): repository-specific instructions for coding agents.
-- [CLAUDE.md](CLAUDE.md): additional project instructions.
-- [LICENSE](LICENSE): license terms.
-- [README.en.md](README.en.md): English project overview and usage.
+- [README](./README.md): Project overview and primary usage documentation.
 
-## Project structure
+## Project documentation
 
-- `cockpit/`.
-- `examples/`: examples and sample configurations.
-- `licenses/`.
-- `scripts/`: developer and build scripts.
-- `skills/`.
-- `tests/`: automated tests.
+- [Agent Setup](./AGENT_SETUP.md): Agent setup and usage guidance.
 
-## Repository
+## AI context
 
-- [GitHub repository](https://github.com/empresanjanini/autopilot-local-llm)
-- Default branch: `main`.
+- [Agents](./AGENTS.md): Instructions and context for AI coding agents.
+- [Claude](./CLAUDE.md): Instructions and context for AI coding agents.
+- [Afinador Harness skill](./skills/afinador-harness/SKILL.md): AI agent skill for Afinador Harness.
+- [Inference Optimisation skill](./skills/inference-optimisation/SKILL.md): AI agent skill for Inference Optimisation.
+
+## Optional
+
+- [Readme.En](./README.en.md): Additional-language README.
+- [Third Party](./THIRD_PARTY.md): Third-party components and notices.
